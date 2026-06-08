@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Navbar</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <nav class="bg-slate-900 text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-14">
+
+            <div class="flex items-center space-x-4">
+                <!-- Menu Button -->
+                <button id="menuBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path
+                            d="M2 13C2 13 8.09476 13 12 13C15.9052 13 22 13 22 13V12H2V13ZM2 8H12H22V7H2V8ZM2 2V3H12H22V2H2Z"
+                            fill="currentColor"></path>
+                    </svg>
+                </button>
+
+                <!-- Sidebar -->
+                <div id="sidebar"
+                    class="fixed top-10 left-[-300px] w-64 h-full bg-slate-900 text-white transition-all duration-300 z-50">
+
+                    <div class="p-4 flex justify-between">
+                        <div class="flex items-center space-x-3">
+                            <div class="border border-white h-20 w-20 rounded-full"></div>
+                            <div class="mt-2 text-sm font-medium">User Name </div>
+
+                        </div>
+                        <button id="closeBtn">✕</button>
+                    </div>
+
+                    <ul class="p-4 space-y-3">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Business</a></li>
+                        <li><a href="#">Technology</a></li>
+                    </ul>
+
+                </div>
+
+
+            </div>
+
+            <div class="flex-1 mx-4">
+                <ul class="flex items-center space-x-6 whitespace-nowrap text-sm font-medium">
+                    <li>
+                        <a href="/?src=mainmenu" class="text-orange-500 border-b-2 border-orange-500 pb-1">होम</a>
+                    </li>
+                    <li>
+                        <a href="/india-news?src=mainmenu" class="hover:text-orange-400 transition">देश</a>
+                    </li>
+                    <li>
+                        <a href="/city-and-states?src=mainmenu" class="hover:text-orange-400 transition">शहर और
+                            राज्य</a>
+                    </li>
+                    <li>
+                        <a href="/election?src=mainmenu" class="hover:text-orange-400 transition">चुनाव</a>
+                    </li>
+                    <li>
+                        <a href="/business?src=mainmenu" class="hover:text-orange-400 transition">कारोबार</a>
+                    </li>
+                    <li>
+                        <a href="/entertainment?src=mainmenu" class="hover:text-orange-400 transition">मनोरंजन</a>
+                    </li>
+
+
+                    <li class="hidden md:block relative">
+                        <button id="moreBtn" class="hover:text-orange-400 font-bold cursor-pointer">
+                            More •••
+                        </button>
+                    </li>
+
+
+
+                    <ul class="flex md:hidden items-center space-x-4 whitespace-nowrap overflow-x-auto no-scrollbar">
+                        <li><a href="/cricket?src=mainmenu">क्रिकेट</a></li>
+                        <li><a href="/astrology?src=mainmenu">ज्योतिष</a></li>
+                        <li><a href="/dailyquiz?src=mainmenu">क्विज</a></li>
+                        <li><a href="/world?src=mainmenu">दुनिया</a></li>
+                        <li><a href="/jobs?src=mainmenu">नौकरी</a></li>
+                        <li><a href="/education?src=mainmenu">शिक्षा</a></li>
+                        <li><a href="/technology?src=mainmenu">टेक</a></li>
+                        <li><a href="/automobiles?src=mainmenu">ऑटो</a></li>
+                        <li><a href="/sports?src=mainmenu">खेल</a></li>
+                        <li><a href="/lifestyle?src=mainmenu">लाइफ़स्टाइल</a></li>
+                    </ul>
+                </ul>
+            </div>
+
+            <div class="flex items-center space-x-4 shrink-0">
+
+                <button
+                    class="hidden sm:flex items-center text-xs bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-full border border-slate-700 font-medium transition cursor-pointer">
+                    <span class="mr-1">📍</span> मेरा शहर
+                </button>
+
+                <form method="get" action="/search" class="relative hidden md:block">
+                    <input name="q" placeholder="खोजें..." type="text" autocomplete="off"
+                        class="bg-white text-xs text-white rounded-full pl-4 pr-8 py-1.5 w-20 focus:w-52 focus:outline-none focus:ring-1 focus:ring-orange-500 transition-all placeholder-slate-400">
+                    <button type="submit" class="absolute right-2.5 top-2 text-slate-400 hover:text-white">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </button>
+                </form>
+
+                <button
+                    class="relative p-1.5 text-slate-400 hover:text-white rounded-full hover:bg-slate-800 transition cursor-pointer"
+                    aria-label="Notifications">
+                    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M11.5 2.16743C10.9617 2.16743 10.5227 2.59282 10.5009 3.1258C10.7978 3.0806 11.102 3.05716 11.4118 3.05716C11.7835 3.05716 12.1471 3.0909 12.4999 3.15549C12.4935 2.60871 12.0483 2.16743 11.5 2.16743ZM9.5 3.16743C9.5 3.23405 9.51303 3.29764 9.53668 3.35576C7.11374 4.15172 5.37061 6.44839 5.37061 9.14428V11.0145V13.6322C5.37061 13.9292 5.27734 14.2175 5.10564 14.4558L4.90437 14.7351L5.58372 15.2246L4.90437 14.7351L3.10758 17.2287C2.86622 17.5637 2.83274 18.0056 3.0209 18.3731C3.20906 18.7406 3.58716 18.9718 4.00003 18.9718H7.0549L9.54384 18.9718C9.74396 19.8951 10.6035 20.5597 11.5882 20.5597C12.573 20.5597 13.4325 19.8951 13.6326 18.9718H15.7687H18.8235C19.2364 18.9718 19.6145 18.7406 19.8027 18.3731C19.9908 18.0056 19.9574 17.5637 19.716 17.2287L17.9192 14.7351L17.0268 15.3782L17.9192 14.7351L17.7179 14.4558C17.5462 14.2175 17.453 13.9292 17.453 13.6322V11.0145L17.453 9.14428C17.453 6.50496 15.7822 4.24829 13.4385 3.40784C13.4777 3.33651 13.5 3.25457 13.5 3.16743C13.5 2.06286 12.6046 1.16743 11.5 1.16743C10.3954 1.16743 9.5 2.06286 9.5 3.16743ZM17.0268 15.3782L18.0309 16.7718L18.8235 17.8718H17.4677H15.7687H12.6485H12.6471H10.1765L7.0549 17.8718H5.35585H4.00003L4.79266 16.7718L5.79682 15.3782L5.99808 15.0989C6.30519 14.6727 6.47062 14.1592 6.47062 13.6322V11.0145V9.14428C6.47061 6.38997 8.68285 4.15716 11.4118 4.15716C14.1407 4.15716 16.353 6.38997 16.353 9.14428L16.353 11.0145V13.6322C16.353 14.1592 16.5184 14.6727 16.8255 15.0989L17.0268 15.3782ZM12.5788 18.9718H10.5977C10.7648 19.3098 11.1321 19.5597 11.5882 19.5597C12.0443 19.5597 12.4117 19.3098 12.5788 18.9718Z"
+                            fill="currentColor"></path>
+                    </svg>
+                    <span class="absolute top-1 right-1 flex h-2 w-2">
+                        <span
+                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-red-500"></span>
+                    </span>
+                </button>
+            </div>
+
+        </div>
+    </nav>
+    <style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+
+
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const sidebar = document.getElementById("sidebar");
+        const closeBtn = document.getElementById("closeBtn");
+
+        menuBtn.addEventListener("click", () => {
+            sidebar.classList.remove("left-[-300px]");
+            sidebar.classList.add("left-0");
+        });
+
+        closeBtn.addEventListener("click", () => {
+            sidebar.classList.remove("left-0");
+            sidebar.classList.add("left-[-300px]");
+        });
+
+
+
+
+
+        const moreBtn = document.getElementById("moreBtn");
+        const moreMenu = document.getElementById("moreMenu");
+
+
+
+        moreBtn.addEventListener("click", () => {
+
+            moreMenu.classList.toggle("hidden");
+        });
+
+        document.addEventListener("click", (e) => {
+            if (!moreBtn.contains(e.target) && !moreMenu.contains(e.target)) {
+                moreMenu.classList.add("hidden");
+            }
+        });
+    </script>
+
+</body>
+
+</html>
