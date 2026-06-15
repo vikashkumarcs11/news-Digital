@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body>
+
+
+
+    <section>
+        <div class="flex flex-col md:flex-row gap-8 w-[85%] mx-auto mt-10 ">
+
+
+            <div class="relative w-full md:w-[40%] lg:w-[50%] border h-100">
+
+                <!-- Left Arrow -->
+                <button
+                    class="absolute left-1 top-1/2 -translate-y-1/2 z-10 bg-black/60 text-white w-8 h-8 rounded-full cursor-pointer hover:bg-black/80 transition flex items-center justify-center">
+                    ❮
+                </button>
+
+                <!-- Right Arrow -->
+                <button
+                    class="absolute right-1 top-1/2 -translate-y-1/2 z-10 bg-black/60 text-white w-8 h-8 rounded-full cursor-pointer hover:bg-black/80 transition flex items-center justify-center">
+                    ❯
+                </button>
+
+                <!-- News Text -->
+                <div class="absolute bottom-0 left-0 right-0 bg-black/60 text-white p-2 text-center">
+                    <p>
+                        ऑनलाइन पानी की बोतल ऑर्डर करना छात्रा को पड़ा महंगा,
+                        साइबर ठगों ने खाते से उड़ाए 2.99 लाख रुपये
+                    </p>
+                </div>
+
+
+                <div class="flex gap-2 row w-full justify-center align-center mt-2 absolute bottom-20 ">
+                    <div class="w-5 border-b-3 border-black/40 cursor-pointer hover:border-gray-700 transition"></div>
+                    <div class="w-5 border-b-3 border-black/40 cursor-pointer hover:border-gray-700 transition"></div>
+                    <div class="w-5 border-b-3 border-black/40 cursor-pointer hover:border-gray-700 transition"></div>
+                    <div class="w-5 border-b-3 border-black/40 cursor-pointer hover:border-gray-700 transition"></div>
+                    <div class="w-5 border-b-3 border-black/40 cursor-pointer hover:border-gray-700 transition"></div>
+                </div>
+            </div>
+
+
+
+
+
+
+            <div class="w-full md:w-[30%] lg:w-[25%] h-100">
+
+                <iframe class="w-full h-full rounded" src="https://www.youtube.com/embed/gCAq-wzvO7Q"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+
+
+            <div class="w-full md:w-[30%] lg:w-[25%] border h-100">
+                Div 3
+            </div>
+
+        </div>
+    </section>
+</body>
+
+</html>
